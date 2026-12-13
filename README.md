@@ -41,8 +41,6 @@ PodDefy is a lightweight native Windows app that brings Apple AirPods battery le
 </p>
 </details>
 
-https://github.com/user-attachments/assets/ff011a70-16e0-408b-b910-504acfb4461f
-
 ## Download
 
 Grab the latest build from the **[Releases page](https://github.com/Juzcallmekaushik/PodDefy/releases/latest)**:
