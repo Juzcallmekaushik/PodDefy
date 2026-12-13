@@ -82,5 +82,5 @@ Found a bug or want to suggest something? Open an issue on the [Issues tab](http
 
 ---
 
-<sub>&copy; 2026 Kaushik Reddy (PodDefy).</sub>
+<sub>&copy; 2026 Kaushik Reddy (PodDefy).\n</sub>
 <sub>&copy; Apple, AirPods, AirPods Pro, and AirPods Max are trademarks of Apple Inc 2026.</sub>
