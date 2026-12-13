@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases/latest"><img src="https://img.shields.io/github/v/release/Juzcallmekaushik/PodDefy?label=Latest&color=DB9956&labelColor=27272a&style=flat-square" alt="Latest Release"></a>
+  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases/latest"><img src="https://img.shields.io/github/v/release/Juzcallmekaushik/PodDefy?label=Latest&color=18181b&labelColor=27272a&style=flat-square" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181b?labelColor=27272a&style=flat-square" alt="Windows 10 and 11">
-  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases"><img src="https://img.shields.io/github/downloads/Juzcallmekaushik/PodDefy/total?style=flat-square&label=Downloads&color=AADB56&labelColor=27272a" alt="Downloads"></a>
+  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases"><img src="https://img.shields.io/github/downloads/Juzcallmekaushik/PodDefy/total?style=flat-square&label=Downloads&color=18181b&labelColor=27272a" alt="Downloads"></a>
 </p>
 
 <p align="center">
@@ -24,11 +24,22 @@
 
 PodDefy is a lightweight native Windows app that brings Apple AirPods battery levels, connection popups, and quick audio controls to Windows 10 and 11. Everything is self-contained, so you don't need to install `.NET` or any third-party drivers.
 
-<!-- Uncomment once you add screenshots to assets/
 <p align="center">
-  <img src="assets/screenshot.png" alt="PodDefy Dashboard" width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.png">
+    <img src="assets/dashboard-dark.png" alt="PodDefy Dashboard" width="100%">
+  </picture>
 </p>
--->
+
+<details>
+<summary>View both Light & Dark themes</summary>
+<br>
+<p align="center">
+  <img src="assets/dashboard-dark.png" alt="PodDefy Dark Theme" width="49%">
+  <img src="assets/dashboard-light.png" alt="PodDefy Light Theme" width="49%">
+</p>
+</details>
 
 ## Download
 
@@ -47,6 +58,16 @@ Pair your AirPods in **Windows Settings > Bluetooth & devices** first, then open
 - **Media automation** — Automatically pauses Spotify, YouTube, or VLC when you disconnect or take your AirPods out.
 - **Per-device settings** — Custom device names, icon overrides, and saved volume levels for each pair you own.
 - **Light & dark themes** — Follows your Windows theme automatically, or switch manually whenever you want.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/popup-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/popup-light.png">
+    <img src="assets/popup-dark.png" alt="PodDefy Connection Popup" width="340">
+  </picture>
+  <br>
+  <sub>Floating connection popup above the Windows taskbar</sub>
+</p>
 
 ## Supported Models
 
@@ -82,5 +103,4 @@ Found a bug or want to suggest something? Open an issue on the [Issues tab](http
 
 ---
 
-<sub>&copy; 2026 Kaushik Reddy (PodDefy).\n</sub>
-<sub>&copy; Apple, AirPods, AirPods Pro, and AirPods Max are trademarks of Apple Inc 2026.</sub>
+<sub>&copy; 2026 Kaushik Reddy. Apple, AirPods, AirPods Pro, and AirPods Max are trademarks of Apple Inc.</sub>
