@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases/latest"><img src="https://img.shields.io/github/v/release/Juzcallmekaushik/PodDefy?label=Latest&color=18181b&labelColor=27272a&style=flat-square" alt="Latest Release"></a>
+  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases/latest"><img src="https://img.shields.io/github/v/release/Juzcallmekaushik/PodDefy?label=Latest&color=DB9956&labelColor=27272a&style=flat-square" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181b?labelColor=27272a&style=flat-square" alt="Windows 10 and 11">
-  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases"><img src="https://img.shields.io/github/downloads/Juzcallmekaushik/PodDefy/total?style=flat-square&label=Downloads&color=18181b&labelColor=27272a" alt="Downloads"></a>
+  <a href="https://github.com/Juzcallmekaushik/PodDefy/releases"><img src="https://img.shields.io/github/downloads/Juzcallmekaushik/PodDefy/total?style=flat-square&label=Downloads&color=DB9956&labelColor=27272a" alt="Downloads"></a>
 </p>
 
 <p align="center">
